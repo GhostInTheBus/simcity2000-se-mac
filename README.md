@@ -58,7 +58,3 @@ Short version, details in [docs/TIL.md](docs/TIL.md):
 * [sc2kfix](https://github.com/sc2kfix/sc2kfix), whose source showed how to tell the game builds apart.
 * SimCity 2000 is a trademark of Electronic Arts. This project is not affiliated with or endorsed by Electronic Arts or Maxis. You must own a copy of the game.
 * Scripts in this repo are MIT licensed, see [LICENSE](LICENSE).
-
-## Support
-
-If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
